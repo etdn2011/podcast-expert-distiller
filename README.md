@@ -119,6 +119,11 @@ cp 生成的SKILL.md experts/[人物名]-perspective/
 | 专家 | 核心领域 | 关键能力 | 来源播客 |
 |------|---------|---------|---------|
 | [Allen宋捷仁](experts/allen-song-perspective/SKILL.md) | 创业/商业模式 | 白痴指数、第一性原理、传统行业颠覆 | 师父商学院EP43 |
+| [Harry](experts/harry-brand-perspective/SKILL.md) | 品牌/电商/创业 | 四拆方法论、MVP+OKR、从模仿到创新 | 师父商学院 |
+| [Charlie](experts/charlie-gm-perspective/SKILL.md) | 市场开拓/品牌管理 | 0到1策略、信任建立、选择不选的战场 | 师父商学院 |
+| [陈修平Joey](experts/joey-chen-perspective/SKILL.md) | 内容创业/课程制作 | 叫好叫座一直卖、固定成本低、短影音行销 | 师父商学院 |
+| [小船LittleBoat](experts/little-boat-perspective/SKILL.md) | 自媒体/知识变现 | 深耕1到100、Day1赚钱架构、数字游牧 | 师父商学院EP14 |
+| [阮慕骅](experts/ruan-muhua-perspective/SKILL.md) | 投资/财务自由 | 双引擎系统、适应性假说、期望值公式 | 师父商学院 |
 
 ---
 
